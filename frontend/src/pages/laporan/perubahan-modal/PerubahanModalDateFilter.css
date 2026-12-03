@@ -1,0 +1,91 @@
+.pm-date-filter {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 0 0 18px;
+  padding: 16px 18px;
+  border: 1px solid #edf0ee;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 3px 12px #26392d08;
+}
+
+.pm-date-filter label {
+  display: grid;
+  flex: 1;
+  gap: 5px;
+  color: #79857d;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.pm-date-filter input {
+  width: 100%;
+  min-height: 38px;
+  padding: 0 10px;
+  border: 1px solid #e4eae5;
+  border-radius: 7px;
+  background: #fff;
+  color: #35433a;
+  font: 10px 'DM Sans', sans-serif;
+}
+
+.pm-calendar-icon {
+  align-self: center;
+  color: #93a095;
+  font-size: 17px;
+}
+
+.pm-date-separator {
+  padding: 0 0 11px;
+  color: #849088;
+  font-size: 9px;
+}
+
+.pm-date-filter button {
+  min-height: 38px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 7px;
+  background: #247856;
+  color: #fff;
+  font: 700 9px 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+.pm-date-filter button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+@media(max-width:560px) {
+  .pm-date-filter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: end;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .pm-calendar-icon {
+    display: none;
+  }
+
+  .pm-date-filter label {
+    min-width: 0;
+  }
+
+  .pm-date-filter input {
+    min-width: 0;
+    font-size: 9px;
+  }
+
+  .pm-date-separator {
+    padding-bottom: 13px;
+  }
+
+  .pm-date-filter button {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+}

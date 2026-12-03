@@ -1,0 +1,48 @@
+# Secrets and machine-specific environment settings
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+
+# Dependencies
+**/vendor/
+**/node_modules/
+
+# Local databases and backups
+**/*.sqlite
+**/*.sqlite-*
+**/*.db
+
+# Generated builds and runtime files
+/frontend/dist/
+/frontend/dist-ssr/
+/backend/public/build/
+/backend/public/hot
+/backend/public/storage
+/backend/storage/logs/*
+!/backend/storage/logs/.gitignore
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitignore
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitignore
+/backend/storage/framework/testing/*
+!/backend/storage/framework/testing/.gitignore
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitignore
+/backend/bootstrap/cache/*.php
+!/backend/bootstrap/cache/.gitignore
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/
+/.zed/

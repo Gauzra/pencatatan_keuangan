@@ -1,0 +1,23 @@
+.nr-statement{overflow:hidden;border:1px solid #edf0ee;border-radius:11px;background:#fff}
+.nr-statement-title{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:19px}
+.nr-statement-title h2{margin:0;color:#2c3931;font:700 13px Manrope,sans-serif}
+.nr-statement-title p{margin:5px 0 0;color:#98a19c;font-size:9px}
+.nr-balance-status{flex:0 0 auto;padding:6px 9px;border-radius:6px;font-size:9px;font-weight:700}
+.nr-balance-status.is-balanced{background:#eaf5ef;color:#287a55}
+.nr-balance-status.is-unbalanced{background:#fff3eb;color:#b4674f}
+.nr-list-head{display:flex;justify-content:space-between;padding:0 19px;height:34px;align-items:center;background:#fafbfa;color:#a0aaa4;font-size:8px;font-weight:700;letter-spacing:.6px}
+.nr-list-section{padding:0 19px 5px}
+.nr-list-section h3{margin:0;padding:15px 0 7px;color:#35443b;font-size:10px;font-weight:700}
+.nr-line{display:flex;min-height:36px;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #f2f4f2;color:#748078;font-size:9px}
+.nr-line span:first-child{min-width:0}
+.nr-line span:last-child{color:#556158;font-weight:600;white-space:nowrap}
+.nr-muted{margin:0;padding:9px 0 12px;border-top:1px solid #f2f4f2;color:#98a19c;font-size:9px}
+.nr-income-line{padding-left:20px;color:#87928b}
+.nr-list-total{display:flex;justify-content:space-between;gap:12px;margin-top:2px;padding:11px 0;border-top:1px solid #e9eeea;color:#34433a;font-size:9px}
+.nr-list-total strong:last-child{white-space:nowrap}
+.nr-list-grand-total{display:flex;justify-content:space-between;gap:12px;margin:5px 19px 0;padding:14px 0;border-top:2px solid #dfe9e2;color:#287a55;font-size:10px}
+.nr-list-grand-total strong:last-child{white-space:nowrap}
+.nr-balance-note{padding:12px 19px;border-top:1px solid #f0f2f0;font-size:9px;line-height:1.6}
+.nr-balance-note.is-balanced{background:#f5faf6;color:#287a55}
+.nr-balance-note.is-unbalanced{background:#fff9f5;color:#aa624a}
+@media(max-width:560px){.nr-statement-title{padding:15px 13px}.nr-list-head{padding:0 13px}.nr-list-section{padding-right:13px;padding-left:13px}.nr-list-grand-total{margin-right:13px;margin-left:13px;font-size:9px}.nr-balance-note{padding:11px 13px}.nr-line{font-size:9px}}

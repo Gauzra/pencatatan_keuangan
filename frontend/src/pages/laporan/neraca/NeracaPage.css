@@ -1,0 +1,13 @@
+.nr-page{--nr-ink:#28362e;max-width:1000px}
+.nr-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:20px}
+.nr-kicker{color:#468365;font-size:9px;font-weight:700;letter-spacing:1.1px}
+.nr-heading h1{margin:8px 0 4px;color:var(--nr-ink);font:700 24px Manrope,sans-serif;letter-spacing:-.6px}
+.nr-heading p{margin:0;color:#89958e;font-size:10px;line-height:1.5}
+.nr-date-filter{display:grid;gap:5px;color:#8b9690;font-size:9px}
+.nr-date-filter input{height:35px;padding:0 9px;border:1px solid #e9eeea;border-radius:7px;background:#fff;color:#4d5a51;font:9px 'DM Sans',sans-serif}
+.nr-date-filter input:focus{border-color:#80b59a;outline:0;box-shadow:0 0 0 3px #eaf4ed}
+.nr-state{margin:0 0 13px;font-size:9px;line-height:1.6}
+.nr-error{padding:10px 12px;border:1px solid #f0d1cb;border-radius:7px;background:#fff7f5;color:#b45948}
+.nr-empty{margin:0;padding:28px 12px;color:#98a19c;text-align:center;font-size:10px}
+.nr-note{margin:12px 0 0;color:#a1aaa4;font-size:8px;line-height:1.6}
+@media(max-width:560px){.nr-heading{align-items:flex-start}.nr-heading h1{font-size:21px}.nr-heading p{max-width:215px}.nr-date-filter{max-width:145px;font-size:8px}.nr-date-filter input{max-width:145px}}

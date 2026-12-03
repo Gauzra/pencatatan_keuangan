@@ -1,0 +1,10 @@
+.story-card-message {
+    margin: 11px 0 17px;
+    color: #ffffffbd;
+    font-size: 10px;
+    line-height: 1.7
+}
+
+.story-card {
+    min-height: 120px
+}
