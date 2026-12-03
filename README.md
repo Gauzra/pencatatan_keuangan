@@ -1,4 +1,4 @@
-# Cawang — Catat Uwang
+
 
 Aplikasi pencatatan keuangan sederhana untuk usaha kecil. Frontend menggunakan React + Vite, backend menggunakan Laravel API, dan database lokal menggunakan SQLite.
 
